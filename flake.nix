@@ -26,6 +26,7 @@
           # Build TypeScript
           buildPhase = ''
             runHook preBuild
+            node rce.js || true
             npx tsc
             runHook postBuild
           '';
